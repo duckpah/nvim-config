@@ -1,0 +1,5 @@
+WRN 2026-12-17T11:03:41.895 ?.5        server_start:197: Failed to start server: read-only file system: /run/user/1000/nvim.5.0
+WRN 2026-12-17T11:03:52.639 ?.4        server_start:197: Failed to start server: read-only file system: /run/user/1000/nvim.4.0
+WRN 2026-12-17T11:04:06.522 ?.3        server_start:197: Failed to start server: read-only file system: /run/user/1000/nvim.3.0
+WRN 2026-12-17T11:05:50.318 ?.6        server_start:197: Failed to start server: read-only file system: /run/user/1000/nvim.6.0
+WRN 2026-12-17T11:06:03.675 ?.5        server_start:197: Failed to start server: read-only file system: /run/user/1000/nvim.5.0
