@@ -15,7 +15,7 @@
 ## keymap
 1. some fundamental keymap like write, copy, and quit
 2. some fundamental options like number, relativenumber, shiftwidth, softtabstop, signcolumn, and enabling ui2
-3. a keymap for going right without exiting insert mode ""(ctrl+l)""
+3. a keymap for exiting close pair (designed for mini.pairs) without exiting insert mode "(ctrl+l)"
 
 ## unrelated
 1. disabling netrw (the old builtin neovim file navigater and explorer)
