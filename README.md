@@ -32,6 +32,7 @@
 - [tiny-inline-diagnostic](lua/plugins/diag.lua): a small plugin with good wrap around for diagnostics
 - [fzf-lua](lua/plugins/fzf.lua): configuring fzf-lua for file exploring and discovering (excluding directories and some basic keymaps)
 - [flash.nvim](lua/plugins/flash.lua): flash.nvim for faster navigation (basic keymaps)
+- [yazi](lua/plugins/yazi.lua): a small standalone plugin for yazi file manager, as inspired by this [reddit post](https://www.reddit.com/r/neovim/comments/1yntkwb/yazi_as_a_floating_file_picker_in_neovim/)
 
 ## License
 Don't have one. I will not be responsible for any uses of this github repo. Do whatever you want with it.

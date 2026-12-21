@@ -5,7 +5,7 @@ vim.pack.add({
 local fzf = require("fzf-lua")
 
 -- excluding find directories
-local excluded_dirs = { "tor-browser", ".cache", ".pki", ".steam", ".cargo", "Pictures", ".local", "Videos", ".config/librewolf" }
+local excluded_dirs = { ".cache", ".pki", ".cargo", "Pictures", ".local", "Videos", ".config/librewolf" }
 
 local function flags(fmt)
     return table.concat(vim.tbl_map(function(d) return fmt:format(d) end, excluded_dirs), " ")
