@@ -1,5 +1,6 @@
 ## 23/12/2026
-- Add a small standalone yazi and lazygit plugins.
+- Remove fish lsp
+- Improve yazi auto resizing and add the same plugin for lazygit.
 - Improve yanking. Add some new keymaps (creating new line without comment)
 - Add some new options (expandtab and tabstop)
 - Add lsp for nixd (for NixOS)

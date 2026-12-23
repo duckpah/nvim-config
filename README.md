@@ -9,7 +9,7 @@
     - Lsp: rust-analyzer, lua-language-server 
 
 ## Keymaps
-- [Basic keymaps](lua/config/keymaps.lua#L5): yanking, restarting neovim, unhighlighting searches, deleting without yanking.
+- [Basic keymaps](lua/config/keymaps.lua#L5): yanking, restarting neovim, unhighlighting searches, deleting without yanking, creating new line without commenting.
 - [Windows](lua/config/keymaps.lua#L20): creating, basic navigation, resizing.
 - [Ctrl+l](lua/config/keymaps.lua#L32): exiting close pairs, go with nvim-autopairs
 
