@@ -1,3 +1,9 @@
+## 23/12/2026
+- Add a small standalone yazi and lazygit plugins.
+- Improve yanking. Add some new keymaps (creating new line without comment)
+- Add some new options (expandtab and tabstop)
+- Add lsp for nixd (for NixOS)
+
 ## 12/21/2026
 - Add flash.nvim with basic configurations
 - Add keymaps for windows creating, navigation, and resizing.

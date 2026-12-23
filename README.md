@@ -22,7 +22,7 @@
 - [LSP](lua/plugins/lsp): lsp configurations (for rust and lua)
     - [init.lua](lua/plugins/lsp/init.lua): loading and enabling lsp configurations
     - [rust-analyzer](lua/plugins/lsp/rust_analyzer.lua): rust lsp configurations
-    - [lua_ls](lua/plugins/lsp/lua_ls.lua): lua lsp configurations
+    - [nixd](lua/plugins/lsp/nixd.lua): lsp for nix language (NixOS)
 - [Treesitter](lua/plugins/treesitter): treesitter configurations (for rust and lua)
     - [init.lua](lua/plugins/treesitter/init.lua): enabling and configuring treesitter (installing languages' parser, loading parsers, auto-enabling parsers) 
     - [rust.lua](lua/plugins/treesitter/rust.lua): enabling rust
@@ -33,6 +33,10 @@
 - [fzf-lua](lua/plugins/fzf.lua): configuring fzf-lua for file exploring and discovering (excluding directories and some basic keymaps)
 - [flash.nvim](lua/plugins/flash.lua): flash.nvim for faster navigation (basic keymaps)
 - [yazi](lua/plugins/yazi.lua): a small standalone plugin for yazi file manager, as inspired by this [reddit post](https://www.reddit.com/r/neovim/comments/1yntkwb/yazi_as_a_floating_file_picker_in_neovim/)
+- [lazygit](lua/plugins/lazygit.lua): a small standalong plugin for lazygit, template imported from the yazi plugin
+
+## Changelog
+- Most changes are written [here](CHANGELOG.md)
 
 ## License
 Don't have one. I will not be responsible for any uses of this github repo. Do whatever you want with it.

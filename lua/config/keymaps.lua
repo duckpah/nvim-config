@@ -3,21 +3,27 @@ vim.g.localmapleader = " "
 local keymap = vim.keymap
 
 -- basic keymaps
+keymap.set("n", "<leader>w", "<cmd>w<CR>")
+keymap.set("n", "<leader>q", "<cmd>q<CR>")
 keymap.set({"n", "v", "x"}, "<leader>y", '"+y' )
-keymap.set({"n", "v", "x"}, "<leader>d", '"+d' )
-keymap.set("n", "<leader>r", ":restart<CR>" )
-keymap.set("n", "<leader>c", ":nohlsearch<CR>" )
-keymap.set({"n", "v"}, "<leader>x", '"_d', {desc = "Delete without yanking"})
+keymap.set("n", "<leader>r", "<cmd>restart<CR>" )
+keymap.set("n", "<leader>c", "<cmd>nohlsearch<CR>" )
+keymap.set({"n", "v"}, "<leader>d", '"_d', {desc = "Delete without yanking"})
+keymap.set("n", "<leader>o", "o<Esc>^Da")
+keymap.set("n", "<leader>O", "O<Esc>^Da")
+
+-- tab
+keymap.set("n", "<C-t>", "<cmd>tabedit<CR>")
 
 -- window
-keymap.set("n", "<leader>sv", ":split<CR>" )
-keymap.set("n", "<leader>sh", ":vsplit<CR>" )
+keymap.set("n", "<leader>sv", "<cmd>split<CR>" )
+keymap.set("n", "<leader>sh", "<cmd>vsplit<CR>" )
 
 -- window resize
-keymap.set("n", "<C-Up>", ":resize +2<CR>", {desc = "Increase window height"} )
-keymap.set("n", "<C-Down>", ":resize -2<CR>", {desc = "Decrease window height"} )
-keymap.set("n", "<C-Left>", ":vertical resize -2<CR>", {desc = "Decrease window width"} )
-keymap.set("n", "<C-Right>", ":vertical resize +2<CR>", {desc = "Increase window width"} )
+keymap.set("n", "<C-Up>", "<cmd>resize +2<CR>", {desc = "Increase window height"} )
+keymap.set("n", "<C-Down>", "<cmd>resize -2<CR>", {desc = "Decrease window height"} )
+keymap.set("n", "<C-Left>", "<cmd>vertical resize -2<CR>", {desc = "Decrease window width"} )
+keymap.set("n", "<C-Right>", "<cmd>vertical resize +2<CR>", {desc = "Increase window width"} )
 
 -- window navigation
 keymap.set("n", "<C-h>", "<C-w>h", {desc = "Move to left window"})
