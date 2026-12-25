@@ -2,7 +2,6 @@ vim.g.mapleader = " "
 vim.g.localmapleader = " "
 local keymap = vim.keymap
 
-
 -- basic keymaps
 keymap.set({"n", "v", "x"}, "<leader>y", '"+y' )
 keymap.set({"n", "v", "x"}, "<leader>d", '"+d' )
@@ -29,7 +28,6 @@ keymap.set("n", "<C-k>", "<C-w>k", {desc = "Move to top window"})
 -- wrap line navigation
 vim.keymap.set({ "n", "x" }, "j", "v:count == 0 ? 'gj' : 'j'", { expr = true })
 vim.keymap.set({ "n", "x" }, "k", "v:count == 0 ? 'gk' : 'k'", { expr = true })
-
 
 -- exit close pair
 keymap.set("i", "<C-l>", function()
